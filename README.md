@@ -1,110 +1,70 @@
 <div align="center">
 
-# 👾 Hi there, I'm Bhuvaneshwaran M!
+# Bhuvaneshwaran M
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=5005F2&center=true&vCenter=true&width=600&lines=Game+Developer+(7%2B+Years);Unity+3D+%26+C%23+Specialist;Unreal+Editor+for+Fortnite+(UEFN)+Expert;Crafting+Immersive+Digital+Experiences" alt="Typing SVG" />
+<a href="https://bhuvaneshportfolio-eight.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=5005F2&center=true&vCenter=true&width=650&lines=Senior+Game+Developer;Unity+and+C%23;UEFN+and+Verse;Mobile%2C+WebGL+and+Fortnite+islands" alt="Senior Game Developer. Unity and C#, UEFN and Verse. Mobile, WebGL and Fortnite islands." />
 </a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-ff0055?style=for-the-badge&logo=wix)](https://1022bhuvanesh.wixsite.com/portfolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bhuvaneshwaran-m-76588563/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1022bhuvanesh@gmail.com)
-
----
-
-### 🚀 About This Space (My Digital Lab)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff0055?style=for-the-badge&logo=vercel&logoColor=white)](https://bhuvaneshportfolio-eight.vercel.app/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-5005F2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://bhuvaneshportfolio-eight.vercel.app/resume.pdf)
+[![Tutorials](https://img.shields.io/badge/Unity_Tutorials-Free-00A86B?style=for-the-badge&logo=unity&logoColor=white)](https://uv-i.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/bhuvaneshwaran-m-765885b3)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhuvi.gamedev@gmail.com)
 
 </div>
 
-**Welcome to my personal code garage!** 🛠️
+I'm a game developer in Chennai. I've been shipping games since 2018: Fortnite islands in UEFN and Verse, and mobile and browser games in Unity and C#. That's 20+ games so far, three of them past 100,000 downloads each.
 
-While I spend my days working as a **Game Developer** delivering scalable projects for studios like *Visceral Technology* and formerly *Hornbillfx*, this GitHub profile is my **personal playground**.
+I spent the first seven years at Hornbillfx, the last two as Lead Game Developer with a team of 10+, where I hired, reviewed code, planned sprints and handled store releases while still writing gameplay code. After that I built Fortnite islands and WebGL games at Visceral Technology. Before games I taught 3D, VFX and Unity for five years, and I still write [free Unity tutorials](https://uv-i.vercel.app/).
 
-Here is where I:
-* 🧪 **Experiment** with new tech stacks (like Unity3D, Cocos Creator, and React Three Fiber).
-* 🎮 **Publish** my own indie game concepts and prototypes.
-* 🌐 **Build** personal web experiences.
+I'm looking for a senior game developer role, anywhere in India, remote or on-site.
+
+## Tech stack
 
 <div align="center">
 
-> *"I am committed to continuous improvement and innovation in the rapidly evolving field of game development."*
-
----
-
-### 🛠️ The Arsenal (Tech Stack)
-
-| Game Engines | Languages | Backend & Cloud | Tools & VC |
+| Game Engines | Languages | Online & Backend | Tools |
 | :---: | :---: | :---: | :---: |
-| <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" /> <br> <img src="https://img.shields.io/badge/Cocos-555555?style=for-the-badge&logo=cocos&logoColor=green" /> <br> <img src="https://img.shields.io/badge/Unreal_Engine-313131?style=for-the-badge&logo=unrealengine&logoColor=white" /> | <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" /> <br> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" /> <br> **VERSE** | <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" /> <br> <img src="https://img.shields.io/badge/Photon-005571?style=for-the-badge&logo=photon&logoColor=white" /> <br> <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=postman&logoColor=white" /> | <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" /> <br> <img src="https://img.shields.io/badge/Perforce-404040?style=for-the-badge&logo=perforce&logoColor=white" /> |
+| <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" /> <br> <img src="https://img.shields.io/badge/UEFN-313131?style=for-the-badge&logo=unrealengine&logoColor=white" /> | <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" /> <br> <img src="https://img.shields.io/badge/Verse-5005F2?style=for-the-badge" /> | <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" /> <br> <img src="https://img.shields.io/badge/Photon-005571?style=for-the-badge" /> <br> <img src="https://img.shields.io/badge/Colyseus-6B3FA0?style=for-the-badge" /> <br> <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=postman&logoColor=white" /> | <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" /> <br> <img src="https://img.shields.io/badge/Perforce-404040?style=for-the-badge&logo=perforce&logoColor=white" /> <br> <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" /> <br> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" /> |
 
----
-
-### 🏆 Featured Professional Work & Milestones
-
-> *"I have overseen game production, sprint management, and shipped titles with over **100k+ downloads**."*
+Android · iOS · WebGL · Fortnite · Mobile AR
 
 </div>
 
-#### 📱 Mobile Games (Shipped)
-* **🏛️ Makkalin Mudhalvar:**
-    * A turn-based political strategy game.
-    * I designed the UI/UX and managed event-driven narratives.
-    * [Google Play](https://play.google.com/store/apps/details?id=com.thepenindia.namadhu_dravidam&hl=en_IN) | [App Store](https://apps.apple.com/in/app/makkalin-mudhalvar/id6504998018)
-* **🦁 Guess in 10:**
-    * A multiplayer trivia game (50k+ downloads).
-    * I built the on-demand content delivery system using Firebase to reduce APK size.
-    * [Google Play](https://play.google.com/store/apps/details?id=com.skillmatics.guessin10&hl=en) | [App Store](https://apps.apple.com/in/app/guess-in-10-by-skillmatics/id1532193910)
-* **📖 Fairside Stories:**
-    * Values-focused RPG for kids.
-    * Implemented tweening animation systems and optimized build size by 118MB.
-    * [Download Link](https://fairside-stories.en.softonic.com/android)
-* **🐘 Harmony: Heroes of Elephantia:**
-    * An educational dungeon crawler with randomly generated levels.
-    * [Google Play](https://play.google.com/store/apps/details?id=com.CincinnatiZoo.Harmony&hl=en_IN)
+## Shipped work
 
-#### 🔮 AR & Emerging Tech
-* **💸 Grameen Guru:**
-    * An AR financial literacy tool.
-    * I engineered the immersive AR fallback experience and multilingual avatar systems.
-    * [Google Play](https://play.google.com/store/apps/details?id=com.Grameen%20Foundation.GrameenGuru&hl=en_IN)
-* **🏰 Fortnite Creative (UEFN):**
-    * Developed "Guess Who" maps using **Verse**, implementing "Best of 5" modes and random character selection logic.
-    * Created multiple features, including **Shop**, **Daily Reward Systems**, **UI Integration** in **Youtuber Tycoon** from Visceral.
-    * [Check out this island!](www.fortnite.com/@playpalrealms/5872-1683-6309)
+### Fortnite islands (Visceral Technology, 2025–26)
 
-#### 🌐 Web Projects
-*  **Hunter's Haul:**
-    * An Endless Runner as a playable ad created in Cocos.
-    * [Launch Site](https://huntershaul.netlify.app/)
-*  **Liv Loot:**
-    * A combination of Bubble Shooter and Brick Breaker as a playable ad created in Cocos.
-    * [Launch Site](https://liv-loot-launch.netlify.app/)
+| Island | What I built |
+| :-- | :-- |
+| [YouTube Tycoon [Gamer Edition]](https://www.fortnite.com/@playpalrealms/5872-1683-6309) | The real-time leaderboard, the shop with Battle Pass and VIP codes, and the economy behind them. 13.3M minutes played, 23.4K favorites. |
+| [Break The Egg [Tycoon]](https://www.fortnite.com/@playpalrealms/9101-4167-9416) | All of it, solo. A four-player egg-hatching tycoon where one config file generates the Verse code. Six versions in the first four weeks. |
+| [Ultimate Restaurant Simulator](https://www.fortnite.com/@visceral/2822-6601-3261) | Core gameplay, transactions and UI, plus a save format that survives updates. The studio now starts new islands from it. |
+| [Guess Who? Board Game](https://www.fortnite.com/@looknorthworld/7387-6907-3174) | The random character pick and a best-of-five mode. 40.9M minutes played. |
+| [Skate Trickz Escape](https://www.fortnite.com/@playpalrealms/2586-5018-3251) | Custom player animations through UEFN's retargeting, gameplay mechanics and transactions. |
 
----
+### Mobile games in Unity (Hornbillfx, 2018–25)
 
-<!-- <div align="center">
+| Game | What I built |
+| :-- | :-- |
+| Makkalin Mudhalvar ([App Store](https://apps.apple.com/in/app/makkalin-mudhalvar/id6504998018)) | Turn-based political strategy, 100,000+ downloads. I led the team and designed the interface that shows what each decision does to the state. |
+| Guess In 10 ([Google Play](https://play.google.com/store/apps/details?id=com.skillmatics.guessin10&hl=en), [App Store](https://apps.apple.com/in/app/guess-in-10-by-skillmatics/id1532193910)) | Family trivia card game, 100,000+ downloads. Built solo in 2020, then run in live ops with my team. New decks arrive from the cloud without an app update. |
+| Fairside Stories | Choice-based story game for children, 100,000+ downloads, kidSAFE certified. I built the animation system and the Firebase backend. |
+| Harmony: Heroes of Elephantia ([Google Play](https://play.google.com/store/apps/details?id=com.CincinnatiZoo.Harmony&hl=en_IN)) | A Minesweeper-style dungeon puzzler made with the Cincinnati Zoo, about the elephants of Northeast India. |
+| GrameenGuru | An AR app that teaches ATMs, AePS and UPI in local dialects. Lessons launch from printed markers and fall back to offline 3D. |
 
-### ⚡ GitHub Stats
-<img src="https://github-readme-stats.vercel.app/api?username=uv-i&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uv-i&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Languages" />
+### Browser games in Unity WebGL (Visceral Technology)
 
-<br>
+More than ten instant-play games for Hike and Shopsy, among them Ludo, Endless Runner, Merge 3 and Sort Shelf. These run inside an app's browser view, where download size decides whether anyone plays, so I cut the Endless Runner build from 34.9 MB to 18.0 MB.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+## Working with AI agents
 
-</div> -->
+I use Claude Code and MCP tools for the repetitive editor work. The architecture, the shipped code and the game decisions stay with me. What I've built so far:
 
-<!--
-**uv-i/uv-i** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- A tool that places and wires a whole UEFN level from one config file, and can be re-run safely.
+- A nine-stage game development pipeline that stops for my approval at every stage.
+- A bot that playtests islands in the real Fortnite client and remembers how it got past each obstacle.
+- A mistakes log the agent reads at the start of every session, so the same error doesn't happen twice.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+The clips, numbers and full history are on the [portfolio](https://bhuvaneshportfolio-eight.vercel.app/). Its [source](https://github.com/uv-i/bhuvanesh_portfolio) is plain HTML, CSS and JS.
